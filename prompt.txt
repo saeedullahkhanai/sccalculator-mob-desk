@@ -1,0 +1,111 @@
+Create a modern, responsive Scientific Calculator web application using only HTML, CSS, and Vanilla JavaScript.
+
+Requirements:
+
+1. Project Structure
+- index.html
+- style.css
+- script.js
+- No external libraries or frameworks.
+- Clean, well-commented, modular code.
+
+2. User Interface
+- Modern glassmorphism design.
+- Dark mode theme with neon blue accents.
+- Rounded buttons with hover and click animations.
+- Responsive layout for desktop, tablet, and mobile.
+- Calculator centered on the page.
+- Large display screen.
+- Separate sections for scientific and basic buttons.
+
+3. Basic Functions
+- Addition (+)
+- Subtraction (-)
+- Multiplication (×)
+- Division (÷)
+- Percentage (%)
+- Decimal (.)
+- Plus/Minus (±)
+- Clear (C)
+- All Clear (AC)
+- Delete (⌫)
+- Equals (=)
+
+4. Scientific Functions
+- sin()
+- cos()
+- tan()
+- asin()
+- acos()
+- atan()
+- log()
+- ln()
+- sqrt()
+- cube root
+- square
+- cube
+- xʸ
+- 10ˣ
+- eˣ
+- factorial
+- absolute value
+- reciprocal (1/x)
+- π
+- Euler's number (e)
+- Random number
+- Modulus
+- Exponential notation
+- Parentheses
+- Degree/Radian toggle
+
+5. Memory Functions
+- MC
+- MR
+- M+
+- M-
+- MS
+
+6. Extra Features
+- Calculation history panel
+- Copy result button
+- Keyboard support
+- Sound toggle
+- Theme toggle (Dark/Light)
+- Real-time expression preview
+- Error handling
+- Prevent invalid expressions
+- Auto-scroll display
+- Smooth animations
+
+7. JavaScript Requirements
+- Use event listeners.
+- Organize code into reusable functions.
+- Avoid eval() if possible.
+- Validate user input.
+- Proper error messages.
+- Maintain calculation history.
+- Keyboard shortcuts for all operations.
+
+8. CSS Requirements
+- CSS Variables
+- Flexbox/Grid
+- Smooth transitions
+- Hover effects
+- Active button animations
+- Responsive media queries
+- Professional typography
+- Shadow and glow effects
+
+9. HTML Requirements
+- Semantic HTML5.
+- Accessible buttons.
+- Proper IDs and classes.
+- Organized layout.
+
+10. Final Output
+Generate three complete files:
+1. index.html
+2. style.css
+3. script.js
+
+The calculator should look like a premium scientific calculator application and all functions must work correctly. Write clean, production-quality code with comments explaining major sections.
